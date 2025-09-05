@@ -1,0 +1,79 @@
+# LaTeX intermediate and build artifacts
+**/*.aux
+**/*.lof
+**/*.log
+**/*.lot
+**/*.fls
+**/*.out
+**/*.toc
+**/*.fmt
+**/*.fot
+**/*.cb
+**/*.cb2
+**/*.dvi
+**/*.xdv
+
+# latexmk
+**/*.fdb_latexmk
+**/*.synctex.gz
+**/*.synctex(busy)
+**/*.synctex.gz(busy)
+
+# BibTeX / Biber
+**/*.bbl
+**/*.bcf
+**/*.blg
+**/*.run.xml
+
+# Index / Glossary / Acronyms
+**/*.idx
+**/*.ilg
+**/*.ind
+**/*.ist
+**/*.acn
+**/*.acr
+**/*.alg
+**/*.glg
+**/*.glo
+**/*.gls
+**/*.glsdefs
+
+# Beamer
+**/*.nav
+**/*.snm
+**/*.vrb
+
+# minted
+**/_minted-*/
+**/*.pyg
+
+# Texpad / arara / xindy etc.
+**/.texpadtmp
+**/*.mw
+**/*.xdy
+
+# Image conversions
+**/*-eps-converted-to.pdf
+
+# PDFs: ignore all compiled PDFs except curated ones
+**/*.pdf
+!examples/**/*.pdf
+!screenshots/**/*.pdf
+# Uncomment to also keep template PDFs:
+# !templates/**/*.pdf
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+Icon?
+Desktop.ini
+*.swp
+*.swo
+*~
+*.tmp
+*.bak
+
+# IDE/project
+.vscode/
+.idea/
+*.code-workspace

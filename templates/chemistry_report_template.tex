@@ -1,0 +1,283 @@
+\documentclass[12pt,a4paper]{article}
+
+% 中文支持包
+\usepackage[UTF8]{ctex}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{chemfig}
+\usepackage{mhchem}
+\usepackage{siunitx}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{hyperref}
+
+% 页面设置
+\geometry{
+    top=2.5cm,
+    bottom=2.5cm,
+    left=2.5cm,
+    right=2.5cm
+}
+
+% 定义浙大蓝色
+\definecolor{zjublue}{RGB}{0,48,135}
+\definecolor{lightgray}{RGB}{240,240,240}
+
+% 设置超链接颜色
+\hypersetup{
+    colorlinks=true,
+    linkcolor=zjublue,
+    filecolor=zjublue,
+    urlcolor=zjublue,
+    citecolor=zjublue
+}
+
+% 标题格式设置
+\titleformat{\section}
+{\color{zjublue}\Large\bfseries}
+{\thesection}{1em}{}
+
+\titleformat{\subsection}
+{\color{zjublue}\large\bfseries}
+{\thesubsection}{1em}{}
+
+\titleformat{\subsubsection}
+{\color{zjublue}\normalsize\bfseries}
+{\thesubsubsection}{1em}{}
+
+% 页眉页脚设置
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\color{zjublue}\small 浙江大学化学实验报告}
+\fancyhead[R]{\color{zjublue}\small \today}
+\fancyfoot[C]{\color{zjublue}\thepage}
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{zjublue}\leaders\hrule height \headrulewidth\hfill}}
+
+% 化学公式设置
+\sisetup{
+    detect-mode,
+    tight-spacing = true,
+    group-digits = false,
+}
+
+% 表格设置
+\captionsetup[table]{
+    labelsep=space,
+    font=small,
+    labelfont=bf
+}
+
+\captionsetup[figure]{
+    labelsep=space,
+    font=small,
+    labelfont=bf
+}
+
+% 自定义命令
+\newcommand{\expinfo}[6]{
+    \begin{center}
+        \begin{tabular}{|>{\centering\arraybackslash}p{3cm}|>{\centering\arraybackslash}p{3cm}|>{\centering\arraybackslash}p{3cm}|>{\centering\arraybackslash}p{3cm}|}
+            \hline
+            \rowcolor{lightgray}
+            \textbf{实验日期} & \textbf{课程名称} & \textbf{指导老师} & \textbf{成绩} \\
+            \hline
+            #1 & #2 & #3 & #4 \\
+            \hline
+            \rowcolor{lightgray}
+            \textbf{学号} & \textbf{姓名} & \textbf{班级} & \textbf{组别} \\
+            \hline
+            #5 & #6 & & \\
+            \hline
+        \end{tabular}
+    \end{center}
+}
+
+\begin{document}
+
+% 关闭首页页眉页脚
+\thispagestyle{empty}
+
+% 封面页
+\begin{center}
+    % 浙大标识和Logo
+    \vspace*{0.5cm}
+    % char在最上方
+    \begin{figure}[H]
+        \centering
+        \includegraphics[height=4cm]{../figures/char.png}
+    \end{figure}
+    
+    \vspace{0.3cm}
+    
+    % logo在char下方，稍大一些
+    \begin{figure}[H]
+        \centering
+        \includegraphics[height=5.6cm]{../figures/logo.png}
+    \end{figure}
+    
+    \vspace{1cm}
+    
+    % 实验题目（不显示"实验题目："文字）
+    {\LARGE\color{zjublue}\bfseries [在此填写实验题目]}
+    
+    \vspace{1.5cm}
+    
+    % 居中的个人信息（整体居中，内容右对齐，内容填在下划线上）
+    \begin{center}
+        \begin{tabular}{r l}
+            {\large 姓名：} & \makebox[6cm]{\underline{\makebox[5.5cm][c]{[在此填写姓名]}}} \\[0.8cm]
+            {\large 学号：} & \makebox[6cm]{\underline{\makebox[5.5cm][c]{[在此填写学号]}}} \\[0.8cm]
+            {\large 实验日期：} & \makebox[6cm]{\underline{\makebox[5.5cm][c]{[在此填写实验日期]}}} \\[0.8cm]
+            {\large 指导老师：} & \makebox[6cm]{\underline{\makebox[5.5cm][c]{[在此填写指导老师]}}} \\[0.8cm]
+        \end{tabular}
+    \end{center}
+    
+    \vspace{1cm}
+    
+    {\large \today}
+    
+\end{center}
+
+\newpage
+
+% 设置页眉页脚
+\pagestyle{fancy}
+
+% 目录页（可选）
+% \tableofcontents
+% \newpage
+
+\section{实验目的}
+
+% 在此填写实验目的
+\begin{enumerate}[leftmargin=2em]
+    \item 
+    \item 
+    \item 
+\end{enumerate}
+
+\section{实验原理}
+
+% 在此填写实验原理，可以包含化学方程式
+% 化学方程式示例：
+% \begin{center}
+%     \ce{2H2 + O2 -> 2H2O}
+% \end{center}
+
+\section{实验试剂与仪器}
+
+\subsection{实验试剂}
+\begin{table}[H]
+    \centering
+    \caption{实验试剂清单}
+    \begin{tabular}{>{\centering\arraybackslash}p{4cm}>{\centering\arraybackslash}p{3cm}>{\centering\arraybackslash}p{3cm}>{\centering\arraybackslash}p{3cm}}
+        \toprule
+        \textbf{试剂名称} & \textbf{分子式} & \textbf{浓度/纯度} & \textbf{用量} \\
+        \midrule
+        & & & \\
+        & & & \\
+        & & & \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\subsection{实验仪器}
+\begin{table}[H]
+    \centering
+    \caption{实验仪器清单}
+    \begin{tabular}{>{\centering\arraybackslash}p{6cm}>{\centering\arraybackslash}p{3cm}>{\centering\arraybackslash}p{4cm}}
+        \toprule
+        \textbf{仪器名称} & \textbf{规格} & \textbf{数量} \\
+        \midrule
+        & & \\
+        & & \\
+        & & \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\section{实验步骤}
+
+\begin{enumerate}[leftmargin=2em]
+    \item 
+    \item 
+    \item 
+    \item 
+\end{enumerate}
+
+\section{实验数据记录与处理}
+
+\subsection{原始数据记录}
+\begin{table}[H]
+    \centering
+    \caption{实验数据记录表}
+    \begin{tabular}{>{\centering\arraybackslash}p{3cm}>{\centering\arraybackslash}p{3cm}>{\centering\arraybackslash}p{3cm}>{\centering\arraybackslash}p{3cm}}
+        \toprule
+        \textbf{测量项目} & \textbf{数值1} & \textbf{数值2} & \textbf{数值3} \\
+        \midrule
+        & & & \\
+        & & & \\
+        & & & \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\subsection{数据处理与计算}
+
+% 在此进行数据计算，可以使用数学公式
+% 数学公式示例：
+% \begin{equation}
+%     c = \frac{n}{V}
+% \end{equation}
+
+\section{实验现象观察}
+
+% 详细记录实验过程中观察到的现象
+\begin{itemize}[leftmargin=2em]
+    \item 
+    \item 
+    \item 
+\end{itemize}
+
+\section{结果与讨论}
+
+\subsection{实验结果}
+
+% 总结实验结果
+
+\subsection{误差分析}
+
+% 分析实验误差来源
+\begin{enumerate}[leftmargin=2em]
+    \item \textbf{系统误差：}
+    \item \textbf{随机误差：}
+    \item \textbf{粗大误差：}
+\end{enumerate}
+
+\subsection{讨论}
+
+% 对实验结果进行讨论和分析
+
+\section{实验小结}
+
+% 总结实验收获和体会
+
+\section*{参考文献}
+% 列出参考文献
+\begin{enumerate}[leftmargin=2em]
+    \item 
+    \item 
+\end{enumerate}
+
+\end{document}
