@@ -7,8 +7,7 @@
   <a href="https://github.com/11111tao/zjuchemreport-tex"><img alt="Stars" src="https://img.shields.io/github/stars/11111tao/zjuchemreport-tex?style=social"></a>
 </p>
 
-专为浙江大学化学实验课程设计的简洁、美观、易上手的 LaTeX 实验报告模板。  
-仓库: [github.com/11111tao/zjuchemreport-tex](https://github.com/11111tao/zjuchemreport-tex) · 许可证: MIT
+为浙江大学化学实验课程设计的简洁、美观、易上手的 LaTeX 实验报告模板。  
 
 ### 特色
 - **规范封面**: 顶部校名 `char`，下方放大 `logo`
@@ -43,7 +42,7 @@
 ### 快速开始
 - 复制模板并编译
 1. **下载模板压缩包**  
-   点击 [Releases 页面](https://github.com/11111tao/zjuchemreport-tex/releases) 或右上角绿色 `Code` 按钮，选择 `Download ZIP`，下载后解压。
+   点击右上角绿色 `Code` 按钮，选择 `Download ZIP`，下载后解压。
 
 2. **打开文件夹**  
    用资源管理器（如“此电脑”）进入解压后的文件夹。
@@ -81,3 +80,4 @@
 - 可在 `screenshots/` 中查看效果图（封面、正文、表格等）
 
 更多用法与自定义请见 `docs/usage.md` 与 `docs/customization.md`。欢迎提交 Issue/PR 到 `11111tao/zjuchemreport-tex`。
+
